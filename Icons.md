@@ -5,3 +5,7 @@ This page documents the source of the icon and images used in this project
 
 [https://fontawesome.com/icons/charging-station?s=solid&f=classic](https://fontawesome.com/icons/charging-station?s=solid&f=classic)
 
+This icon was saved as a SVG and as instantiated as a MarkerImage thus, the Size() sets an appropriate size for the icon on the map
+
+`const chargePointIcon = new google.maps.MarkerImage('./assets/icons/charging-station-solid.svg', null, null, null, new google.maps.Size(30, 30));`
+
