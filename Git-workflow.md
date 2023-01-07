@@ -1,6 +1,6 @@
 # The workflow adopted for this project is as follows
 
-1. Develop on individual branches
+### 1. Develop on individual branches
 
 * Development issues are implemented on a feature branch
 * Bug fixes are implemented on a bugfix branch
@@ -11,19 +11,19 @@
 
 ***
 
-2. Merge into the development branch
+### 2. Merge into the development branch
 
 When development on a branch is complete and ready to be merged a pull request (PR) is raised from the branch into the development branch. This can be reviewed and approved by anyone on the team.
 
 ***
 
-3. Once the milestone for the MVP has been reached publish
+### 3. Once the milestone for the MVP has been reached publish
 
 The development branch builds up until the criteria for a minimum viable product (MVP) are met. At this point a pull request for development > main will be raised and the project can be published on GitHub pages.
 
 ***
 
-4. Continue development to the next milestone
+### 4. Continue development to the next milestone
 
 Development can continue pulling branches into development until the next milestone is reached. At this point the current MVP in main can be tagged with a version label or pulled into a release/X.Y.Z branch and a new PR raised from development > main.
 
