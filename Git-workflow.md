@@ -9,13 +9,19 @@
 
 **Rules are setup to prevent pushes directly into the main or development branches ; changes can only be merged into these branches via a pull request which involves a review by another member of the team**
 
+***
+
 2. Merge into the development branch
 
 When development on a branch is complete and ready to be merged a pull request (PR) is raised from the branch into the development branch. This can be reviewed and approved by anyone on the team.
 
+***
+
 3. Once the milestone for the MVP has been reached publish
 
 The development branch builds up until the criteria for a minimum viable product (MVP) are met. At this point a pull request for development > main will be raised and the project can be published on GitHub pages.
+
+***
 
 4. Continue development to the next milestone
 
