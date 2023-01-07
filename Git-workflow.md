@@ -1,6 +1,4 @@
-# Git workflow
-
-## The workflow adopted for this project is as follows
+### The workflow adopted for this project is as follows
 
 * Development issues are implemented on a feature branch
 * Bug fixes are implemented on a bugfix branch
