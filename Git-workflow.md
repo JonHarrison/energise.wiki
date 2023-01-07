@@ -7,13 +7,13 @@
 * Prototype or experimental code to investigate a concept or provide a code snippet for some aspect of the application are implemented on a prototype branch
 * Any other branches are generated as required but should follow the type/description structure
 
-#### Rules are setup to prevent pushes directly into the main or development branches ; changes can only be merged into these branches via a pull request which involves a review by another member of the team
+**Rules are setup to prevent pushes directly into the main or development branches ; changes can only be merged into these branches via a pull request which involves a review by another member of the team**
 
-### When development on a branch is complete and ready to be merged a pull request (PR) is raised from the branch into the development branch. This can be reviewed and approved by anyone on the team.
+When development on a branch is complete and ready to be merged a pull request (PR) is raised from the branch into the development branch. This can be reviewed and approved by anyone on the team.
 
-### The development branch builds up until the criteria for a minimum viable product (MVP) are met. At this point a pull request for development > main will be raised and the project can be published on GitHub pages.
+The development branch builds up until the criteria for a minimum viable product (MVP) are met. At this point a pull request for development > main will be raised and the project can be published on GitHub pages.
 
-### Development can continue pulling branches into development until the next milestone is reached. At this point the current MVP in main can be tagged with a version label or pulled into a release/X.Y.Z branch and a new PR raised from development > main.
+Development can continue pulling branches into development until the next milestone is reached. At this point the current MVP in main can be tagged with a version label or pulled into a release/X.Y.Z branch and a new PR raised from development > main.
 
 ## Resources
 
