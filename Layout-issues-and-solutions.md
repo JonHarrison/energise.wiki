@@ -2,7 +2,7 @@
 
 The slideshow images caused the carousel to extend below the bottom of the browser window meaning that the captions were hidden. To resolve this max-height and object-fit styles were required
 
-        <div class="carousel-inner" role="listbox" style="max-height:900px !important; object-fit:cover;">
+        <div class="carousel-inner" role="listbox" style="max-height:100vh !important; object-fit:cover;">
 
 ## Navbar search location and mobile layout
 
