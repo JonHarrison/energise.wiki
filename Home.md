@@ -6,5 +6,5 @@ The openchargemap API server stopped responding to requests the day before the p
 
 { "demoMode" : "true" }
 
-to the energise.settings in your browser local storage
+to the energise.settings key in your browser local storage
 
